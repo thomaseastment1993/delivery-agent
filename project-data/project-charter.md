@@ -1,4 +1,8 @@
 # Project Charter
+<!-- sync:start -->
+> **Last synced with Excel:** 2026-12-17T13:06:02+00:00 (Excel -> markdown)
+> Source: `project-data-excel/project-charter.xlsx` (saved 2026-12-17T13:02:31+00:00, sha256 2171e0401c35). Do not edit by hand; edit the workbook and refresh (`/sync-data`).
+<!-- sync:end -->
 
 > **DUMMY DATA**: fictional project and vendors, for testing the delivery agents only.
 

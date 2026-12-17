@@ -1,4 +1,8 @@
 # Benefits Register
+<!-- sync:start -->
+> **Last synced with Excel:** 2026-12-17T13:06:02+00:00 (Excel -> markdown)
+> Source: `project-data-excel/benefits-register.xlsx` (saved 2026-12-17T13:02:31+00:00, sha256 a83752a7149a). Do not edit by hand; edit the workbook and refresh (`/sync-data`).
+<!-- sync:end -->
 
 > **DUMMY DATA** (Project Gateway Switch). No benefits are realised before cutover (2027-03-27), so Actual is "—" for now.
 

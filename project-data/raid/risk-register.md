@@ -1,4 +1,8 @@
 # Risk Register
+<!-- sync:start -->
+> **Last synced with Excel:** 2026-12-17T13:06:02+00:00 (Excel -> markdown)
+> Source: `project-data-excel/risk-register.xlsx` (saved 2026-12-17T13:02:31+00:00, sha256 457991a9b73d). Do not edit by hand; edit the workbook and refresh (`/sync-data`).
+<!-- sync:end -->
 
 > **DUMMY DATA** (Project Gateway Switch). Score = P x I. 1-6 Low, 8-12 Medium, 15-25 High.
 > Last reviewed 2026-11-17. RAID cadence is weekly (charter), so every open risk carries a review date no later than 7 days out (next: 2026-11-24).

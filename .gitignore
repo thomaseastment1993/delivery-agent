@@ -2,4 +2,5 @@
 .claude/settings.local.json
 # Keep real project data out of git by default; remove if the repo is private and you want it tracked
 project-data/**/*.local.*
+project-data-excel/.sync-state.json
 .env

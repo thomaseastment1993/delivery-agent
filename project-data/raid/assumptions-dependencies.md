@@ -1,4 +1,8 @@
 # Assumptions & Dependencies
+<!-- sync:start -->
+> **Last synced with Excel:** 2026-12-17T13:06:02+00:00 (Excel -> markdown)
+> Source: `project-data-excel/assumptions-dependencies.xlsx` (saved 2026-12-17T13:02:31+00:00, sha256 e9ca917aedcd). Do not edit by hand; edit the workbook and refresh (`/sync-data`).
+<!-- sync:end -->
 
 > **DUMMY DATA** (Project Gateway Switch).
 

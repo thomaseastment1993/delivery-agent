@@ -1,4 +1,8 @@
 # Context Sources
+<!-- sync:start -->
+> **Last synced with Excel:** 2026-12-17T13:06:02+00:00 (Excel -> markdown)
+> Source: `project-data-excel/context-sources.xlsx` (saved 2026-12-17T13:02:31+00:00, sha256 165e48c43542). Do not edit by hand; edit the workbook and refresh (`/sync-data`).
+<!-- sync:end -->
 
 Use this index to find supporting project context held outside the project's managed records. `project-data/` remains the source of truth for current project state; linked sources provide evidence or background and do not replace the project records.
 
